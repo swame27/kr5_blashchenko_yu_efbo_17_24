@@ -1,0 +1,13 @@
+{
+  "name": "practice-27-rabbitmq",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "producer": "node producer.js",
+    "worker1": "WORKER_ID=1 node consumer.js",
+    "worker2": "WORKER_ID=2 node consumer.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.3"
+  }
+}
