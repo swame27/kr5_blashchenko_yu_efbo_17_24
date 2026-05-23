@@ -1,11 +1,3 @@
-# Менеджер задач — КР5
-
-> **Дисциплина:** Фронтенд и бэкенд разработка · Семестр 4, 2025/2026
-
-## Описание
-
-Kanban-доска для управления задачами с GraphQL API, JWT-авторизацией и асинхронной обработкой через RabbitMQ.
-
 ## Стек технологий
 
 - **Frontend:** React + Vite (lazy loading, code splitting, rollup-plugin-visualizer)
